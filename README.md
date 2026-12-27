@@ -1,5 +1,9 @@
 # Dentist Clinic
 
+**[Try the SmileCare live demo ↗](https://dentist-clinic.sofianebelhia150.workers.dev/)**
+
+Switch between Admin and Front desk, book an appointment or open the [waiting room](https://dentist-clinic.sofianebelhia150.workers.dev/waiting-room). The demo uses fictional patients and resets on reload. Please use sample data only.
+
 Modern React + Supabase app for managing patients, appointments, and the waiting room in a dental clinic.
 
 ## Highlights
@@ -101,7 +105,7 @@ npm run preview
 ## Queue Flow (Current)
 
 - Queue is filtered to **today** for cleaner daily operations.
-- Today�s `scheduled`/`in-progress` appointments are auto-synced into queue.
+- Today’s `scheduled`/`in-progress` appointments are auto-synced into queue.
 - Duplicate active queue entries are prevented.
 - `No Show` marks queue row as `done` and cancels the matching today appointment.
 - Waiting room updates in realtime via Supabase subscriptions on `queue` and `appointments`.
